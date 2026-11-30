@@ -15,7 +15,7 @@ toc_sticky: true
 
 Interested in volunteering as a reviewer or an AC? Please fill out [this form](https://docs.google.com/forms/d/1Pw-tad73NVNCioJ3L3puNQW7VY08R04znyt0pFgamu8/viewform). We’d be glad to hear from you. Feel free to contact the PCs (Emmanuele Chersoni and Dong Nguyen) at [starsem-2027@googlegroups.com](mailto:starsem-2027@googlegroups.com) if you have any questions.
 
-## **Building on \*SEM 2026, the conference will:**
+## Building on \*SEM 2026, the conference will:
 
 ### 1. Center Research Questions:
 
