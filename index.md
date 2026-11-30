@@ -13,6 +13,7 @@ header:
       url: /calls/
   caption: '[Photo by 掬茶](https://commons.wikimedia.org/wiki/File:Golden_Pavilion_(Kinkaku)_20260921c.jpg)'
 ---
+## Welcome!
 
 The 16th Joint Conference on Lexical and Computational Semantics (\*SEM2027) is organized and sponsored by SIGLEX (ACL), and will be co-located with ACL 2027.
 
