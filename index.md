@@ -1,7 +1,7 @@
 ---
 permalink: /
 layout: single
-title: "*SEM 2027"
+title: "The 16th Joint Conference on Lexical and Computational Semantics"
 excerpt: "The 16th Joint Conference on Lexical and Computational Semantics"
 author_profile: false
 ---
