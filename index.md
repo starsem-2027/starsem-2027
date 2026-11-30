@@ -19,6 +19,6 @@ The 16th Joint Conference on Lexical and Computational Semantics (\*SEM2027) is 
 
 ## Important Dates
 
-[More details soon]
+[More details coming soon]
 
 {% include deadlines.html %}
