@@ -101,3 +101,7 @@ Submissions should follow the [ARR formatting requirements](https://github.com/a
 {% include deadlines.html %}
 
 The dates will be further clarified soon. Following the [ACL and ARR policies](https://www.aclweb.org/portal/content/report-acl-committee-anonymity-policy), there is no anonymity period requirement.
+
+## Contact Information
+
+For questions contact the PCs at [starsem-2027@googlegroups.com](mailto:starsem-2027@googlegroups.com).
