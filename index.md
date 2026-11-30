@@ -5,7 +5,7 @@ title: "*SEM 2027"
 excerpt: "The 16th Joint Conference on Lexical and Computational Semantics"
 author_profile: false
 header:
-  overlay_image: /assets/images/golden_pavilion.jpg
+  overlay_image: /assets/images/golden_pavillion.jpg
   overlay_filter: 0.4
   show_overlay_excerpt: true
   actions:
