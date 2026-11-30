@@ -5,7 +5,7 @@ main:
     url: /calls/
   - title: "Program"
     url: /program/
-  - title: "Committees"
+  - title: "Committee"
     url: /committees/
   - title: "Venue"
     url: /venue/
