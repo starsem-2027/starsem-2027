@@ -1,0 +1,11 @@
+main:
+  - title: "Home"
+    url: /
+  - title: "Calls"
+    url: /calls/
+  - title: "Program"
+    url: /program/
+  - title: "Committees"
+    url: /committees/
+  - title: "Venue"
+    url: /venue/
