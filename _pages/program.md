@@ -4,4 +4,4 @@ permalink: /program/
 layout: single
 ---
 
-Coming Soon
+Coming Soon.
